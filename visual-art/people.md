@@ -1,0 +1,125 @@
+---
+id: ART-PPL
+title: People drawn on in visual art
+skillset: visual-art
+summary: Roster of the masters, teachers and working voices behind the visual-art tips, one line each, with the avenues that cite them.
+open_when: ["checking who a tip comes from", "finding which avenue draws on a given artist"]
+related: [README.md, sources/README.md]
+---
+
+# People drawn on in visual art
+Avenue codes: SEE seeing and drawing, CMP composition, VAL value and light, COL colour, EDG edges and finish, SHP shape and character, VDV visual development, STO storytelling, GRA graphic image, STY style and voice, PRA practice, WRK workflow. Community voices are marked in their role.
+
+- **Edwin Austin Abbey** (American illustrator and muralist, Boston Public Library murals). Avenues: PRA.
+- **Mitch Albala** (landscape painter and author, *Landscape Painting*). Avenues: VAL.
+- **Josef Albers** (painter and colour teacher, *Interaction of Color*). Avenues: COL.
+- **Harry Anderson** (American illustrator, religious paintings in casein). Avenues: WRK.
+- **David Apatoff** (illustration critic, Illustration Art blog). Avenues: EDG, STO, CMP.
+- **Hans Bacher** (German production designer, *Mulan*, *Dream Worlds*). Avenues: CMP.
+- **Tom Bancroft** (Disney animator and author, *Creating Characters with Personality*). Avenues: SHP.
+- **Charles Bargue** (French lithographer, *Cours de dessin* with Gérôme). Avenues: SEE.
+- **Saul Bass** (American graphic designer, film posters and title sequences). Avenues: GRA.
+- **John Berkey** (American illustrator, bold casein and oil space art). Avenues: WRK.
+- **Mary Blair** (Disney colour stylist, *Cinderella*, *Peter Pan*, "it's a small world"). Avenues: COL, SHP, VDV.
+- **Horace Lecoq de Boisbaudran** (French teacher, *Éducation de la mémoire pittoresque*). Avenues: SEE.
+- **Robert Bringhurst** (Canadian typographer and poet, *The Elements of Typographic Style*). Avenues: GRA, STY.
+- **Marco Bucci** (Canadian illustrator and painting teacher, Skillshare and Proko courses). Avenues: CMP, VAL, COL, PRA, WRK.
+- **John Canemaker** (animation historian, *The Art and Flair of Mary Blair*). Avenues: SHP.
+- **Caravaggio** (Italian Baroque painter, tenebrism). Avenues: VAL.
+- **John F. Carlson** (landscape painter, *Carlson's Guide to Landscape Painting*). Avenues: VAL.
+- **Carolus-Duran** (French portraitist and teacher of Sargent, sight-size atelier). Avenues: SEE.
+- **John Clark** (art historian, *The Asian Modern*). Avenues: STO.
+- **Jean-Baptiste-Camille Corot** (French landscape painter, soft late landscapes). Avenues: EDG.
+- **Pascal Dagnan-Bouveret** (French academic painter, *An Accident*, 1879). Avenues: STO.
+- **Marc Davis** (Disney animator and Imagineer, Maleficent, Cruella de Vil). Avenues: SHP.
+- **Edgar Degas** (French painter, cropped and asymmetric compositions after Japanese prints). Avenues: CMP.
+- **Andreas Deja** (Disney supervising animator, Jafar, Scar; Deja View blog). Avenues: SHP.
+- **Arthur Wesley Dow** (American painter and teacher, *Composition*, 1899; brought notan into Western teaching). Avenues: CMP.
+- **Harvey Dunn** (American illustrator and teacher, *An Evening in the Classroom*, 1934). Avenues: STO.
+- **Eyvind Earle** (Disney background and colour stylist, *Sleeping Beauty*). Avenues: COL, SHP, VDV.
+- **Samuel Earp** (British landscape painter and blogger, on Payne's stems). Avenues: CMP.
+- **Betty Edwards** (art educator, *Drawing on the Right Side of the Brain*). Avenues: SEE.
+- **K. Anders Ericsson** (psychologist, deliberate practice research, *Peak*). Avenues: PRA.
+- **Nathan Fowkes** (American visual development artist and teacher, DreamWorks, *How to Paint Landscapes*). Avenues: CMP, STO, VAL, COL, VDV, PRA.
+- **Sara Genn** (painter, Painter's Keys writer). Avenues: PRA.
+- **Bob Gill** (American-British graphic designer and teacher, *Forget All the Rules*). Avenues: GRA, STY.
+- **Jean Giraud / Moebius** (French comics artist, *Blueberry*, *Arzach*). Avenues: STY.
+- **Milton Glaser** (American graphic designer, I Love NY, Dylan poster). Avenues: GRA, STY.
+- **Ira Glass** (American radio producer, This American Life, "the taste gap"). Avenues: STY.
+- **Vincent van Gogh** (Dutch painter, copied the Bargue course). Avenues: SEE.
+- **Juanjo Guarnido** (Spanish comics artist, *Blacksad*). Avenues: SHP.
+- **Arthur Guptill** (illustrator and author on technique). Avenues: COL.
+- **James Gurney** (illustrator and author, *Dinotopia*, Gurney Journey blog). Avenues: SEE, CMP, STO, VAL, COL, EDG, WRK, PRA.
+- **Michael Hampton** (painter and educator, *Figure Drawing: Design and Invention*). Avenues: SEE.
+- **Kenya Hara** (Japanese designer, Muji art director, *White*). Avenues: GRA.
+- **Charles Hawthorne** (painter and teacher, Cape Cod School of Art). Avenues: COL.
+- **Robert Henri** (American painter and teacher, *The Art Spirit*). Avenues: EDG, STY.
+- **Utagawa Hiroshige** (Japanese ukiyo-e artist, *One Hundred Famous Views of Edo*). Avenues: CMP.
+- **Katsushika Hokusai** (Japanese ukiyo-e master, *Hokusai Manga*). Avenues: SEE, CMP, STY, PRA.
+- **Charles Merritt Houghton** (comics writer and artist, The Broken Page). Avenues: CMP.
+- **George Inness** (American tonalist landscape painter). Avenues: EDG.
+- **Jeff Kamangara** (community blogger studying Loomis). Avenues: SEE.
+- **Will Kemp** (painter and teacher, Will Kemp Art School). Avenues: EDG.
+- **Chip Kidd** (American book-cover designer, *Jurassic Park* cover, *Judge This*). Avenues: GRA.
+- **Kim Jung Gi** (Korean illustrator, live memory drawing, *SketchBook*). Avenues: SEE, STY.
+- **Austin Kleon** (American writer and artist, *Steal Like an Artist*). Avenues: STY.
+- **J. C. Leyendecker** (American illustrator, 322 *Saturday Evening Post* covers). Avenues: CMP, STO, EDG, STY.
+- **Andrew Loomis** (American illustrator and teacher, *Figure Drawing for All It's Worth*). Avenues: SEE, CMP, STO.
+- **Ellen Lupton** (American designer, writer and curator, *Thinking with Type*). Avenues: GRA.
+- **Kevin Macpherson** (plein air painter, *Fill Your Oil Paintings with Light & Color*). Avenues: VAL, COL.
+- **Vladimir Makovsky** (Russian genre painter, *Before Explaining*). Avenues: STO.
+- **Gregory Manchess** (American illustrator, *Above the Timberline*, Muddy Colors). Avenues: CMP, STO.
+- **Frank Mason** (painter and Art Students League teacher, prismatic palette). Avenues: VAL, COL.
+- **Iain McCaig** (concept artist, Darth Maul and Queen Amidala designs for *Star Wars Episode I*). Avenues: VDV.
+- **Ralph McQuarrie** (concept and production painter, original *Star Wars* trilogy). Avenues: VDV.
+- **Syd Mead** (industrial designer and visual futurist, *Blade Runner*, *Aliens*, *Tron*). Avenues: VDV.
+- **Mike Mignola** (American comics artist, *Hellboy*). Avenues: STY.
+- **Jess Morris** (animator, community notes on Silver's Schoolism course). Avenues: SHP.
+- **Alphonse Mucha** (Czech artist, Art Nouveau posters, *The Slav Epic*). Avenues: STY.
+- **Craig Mullins** (digital painting pioneer and concept artist). Avenues: VAL, COL, EDG, WRK, VDV, PRA.
+- **Josef Müller-Brockmann** (Swiss graphic designer, Musica Viva posters, *Grid Systems*). Avenues: GRA.
+- **Kimon Nicolaides** (American teacher, *The Natural Way to Draw*). Avenues: SEE, PRA.
+- **Sam Nielson** (visual development artist, Blizzard colour keys, Disney Interactive, BYU teacher). Avenues: VDV.
+- **Karla Ortiz** (concept artist and illustrator, Senate witness on generative AI). Avenues: WRK.
+- **William McGregor Paxton** (Boston School painter, modelled within shadow). Avenues: VAL.
+- **Edgar Payne** (American landscape painter, *Composition of Outdoor Painting*, 1941). Avenues: CMP.
+- **Stan Prokopenko** (figure-drawing educator, Proko). Avenues: SEE, PRA.
+- **Howard Pyle** (American illustrator and teacher, Brandywine School). Avenues: CMP, STO.
+- **Dieter Rams** (German industrial designer, Braun, ten principles of good design). Avenues: GRA.
+- **Paul Rand** (American graphic designer, IBM, UPS and NeXT identities). Avenues: GRA, STY.
+- **Frank J. Reilly** (painter and Art Students League teacher, value-string palette). Avenues: VAL.
+- **Rembrandt van Rijn** (Dutch painter, chiaroscuro). Avenues: VAL, EDG.
+- **Ian Roberts** (Canadian-American painter, *Mastering Composition*). Avenues: CMP.
+- **Scott Robertson** (industrial and entertainment designer, *How to Draw*, *How to Render*). Avenues: VDV.
+- **Norman Rockwell** (American illustrator, *Saturday Evening Post* covers, *Rockwell on Rockwell*). Avenues: STO, STY, WRK.
+- **John Singer Sargent** (American portrait painter, via pupils' accounts in Charteris's *John Sargent*). Avenues: SEE, EDG, WRK, PRA.
+- **Mead Schaeffer** (American illustrator, Harvey Dunn student). Avenues: CMP.
+- **August Friedrich Schenck** (German-French animal painter, *Sheep in a Meadow*). Avenues: CMP.
+- **Paula Scher** (American graphic designer, Pentagram, Public Theater identity). Avenues: GRA, STY.
+- **Ron Schick** (author, *Norman Rockwell: Behind the Camera*, 2009). Avenues: STO.
+- **Richard Schmid** (realist painter, *Alla Prima*). Avenues: VAL, COL, EDG.
+- **Jeff Searle** (painter, digital portrait tutorials; community voice). Avenues: WRK.
+- **Stephen Silver** (character designer, *Kim Possible*, *Danny Phantom*, *The Silver Way*). Avenues: SHP.
+- **Joaquín Sorolla** (Spanish painter of sunlight). Avenues: COL, EDG.
+- **Harold Speed** (British painter and teacher, *The Practice and Science of Drawing*). Avenues: SEE.
+- **Walt Stanchfield** (Disney animator and drawing teacher, *Drawn to Life*). Avenues: SEE, SHP.
+- **Hans-Peter Szameit** (Swedish Academy of Realist Art, critic of sight-size). Avenues: SEE.
+- **Emilio Sánchez-Perrier** (Spanish landscape painter). Avenues: EDG.
+- **Iwao Takamoto** (Disney animator, later Hanna-Barbera designer of Scooby-Doo). Avenues: SHP.
+- **Ikko Tanaka** (Japanese graphic designer, Nihon Buyo posters, Muji identity). Avenues: GRA, STY.
+- **Frank Thomas and Ollie Johnston** (Disney animators, *The Illusion of Life*). Avenues: SEE, SHP.
+- **Titian** (Venetian painter, early loaded lights over thin shadows). Avenues: EDG.
+- **Jan Tschichold** (German typographer, *Die neue Typographie*, Penguin Composition Rules). Avenues: GRA.
+- **J. M. W. Turner** (English landscape painter, *The Dark Rigi*). Avenues: EDG.
+- **Fritz von Uhde** (German painter, *Schwerer Gang*). Avenues: EDG.
+- **June Underwood** (painter, Art and Perception blog; community voice). Avenues: EDG.
+- **Raja Ravi Varma** (Indian painter, *Shakuntala*, *Hamsa Damayanti*). Avenues: STO, STY.
+- **Massimo Vignelli** (Italian designer, NYC subway map, *The Vignelli Canon*). Avenues: GRA.
+- **Glenn Vilppu** (figure-drawing teacher and Disney/animation instructor, *Vilppu Drawing Manual*). Avenues: SEE.
+- **Anthony Waichulis** (trompe l'oeil painter and teacher, Waichulis Studio). Avenues: VAL, PRA.
+- **Claire Wendling** (French illustrator and creature artist, *Desk*, *Drawers*). Avenues: SEE, SHP.
+- **Tyrus Wong** (Chinese-American painter, visual style of Disney's *Bambi*). Avenues: EDG.
+- **Xie He** (6th-century Chinese critic, Six Principles of painting). Avenues: EDG.
+- **Dasha Zaitseva** (artist who reported Mullins's Masterclass; community voice). Avenues: EDG, WRK, VDV, PRA.
+- **Feng Zhu** (concept designer, founder of FZD School of Design, Design Cinema series). Avenues: VDV, PRA, WRK.
+- **Anders Zorn** (Swedish painter, the "Zorn palette"). Avenues: COL.

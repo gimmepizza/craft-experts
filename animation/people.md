@@ -1,0 +1,174 @@
+---
+id: ANI-PPL
+title: People drawn on in animation
+skillset: animation
+summary: Roster of the masters, working professionals, critics and community voices behind the animation tips, one line each, with the avenues that cite them.
+open_when: ["checking who a tip comes from", "finding which avenue draws on a given animator"]
+related: [README.md, sources/README.md]
+---
+
+# People drawn on in animation
+Avenue codes: PRI principles, TIM timing and spacing, ACT acting, POS posing and appeal, STG staging, PHY weight and physics, DLG dialogue and the face, WRK workflow, SMP stop-motion performance, SMS stop-motion shooting, STY style, LOP loops and short form. Sorted by surname.
+
+## Masters, working professionals and critics
+- **Eric Adkins** (stop-motion crew, *Marcel the Shell with Shoes On*). Avenues: SMS.
+- **Vincent Alexander** (animation historian, Cartoon Brew Animator Spotlight). Avenues: PRI, TIM, ACT, POS, STY.
+- **Amid Amidi** (editor, Cartoon Brew). Avenues: PRI, SMP, STY.
+- **Sandra Andersen** (art department, *Wolfwalkers*). Avenues: STY.
+- **Wes Anderson** (director, *Fantastic Mr. Fox*, *Isle of Dogs*). Avenues: SMP.
+- **Tex Avery** (Warner Bros. and MGM director, wild takes). Avenues: PRI, TIM.
+- **Art Babbitt** (Disney animator, Goofy and the *Fantasia* mushrooms). Avenues: TIM.
+- **Frédéric Back** (Canadian animator, *The Man Who Planted Trees*). Avenues: STY.
+- **Carlos Baena** (Pixar animator, co-founder of Animation Mentor). Avenues: PRI, ACT, POS, STG.
+- **Joe Barbera** (co-founder of Hanna-Barbera). Avenues: STY.
+- **Berthold Bartosch** (animator, *L'Idée*, worked with Reiniger). Avenues: SMS.
+- **Will Becher** (Aardman director and supervising animator, *Shaun the Sheep*). Avenues: DLG, SMP, SMS.
+- **Josh Beveridge** (head of character animation, *Spider-Man: Into the Spider-Verse*). Avenues: TIM, STY.
+- **Szymon Biernacki** (*Klaus* crew, interviewed on its 2D lighting). Avenues: STY.
+- **Brad Bird** (director, *The Iron Giant*, *The Incredibles*). Avenues: PRI, TIM, ACT.
+- **Matthias Brown** (loop artist, TraceLoops). Avenues: LOP.
+- **Simón Bucher** (pixilation and stop-motion director). Avenues: SMS.
+- **Sam Cabanac** (animator, *Klaus*). Avenues: TIM, ACT, POS, STG, WRK.
+- **Bobe Cannon** (UPA animator and director, *Gerald McBoing-Boing*). Avenues: TIM, STY.
+- **Sylvain Chomet** (director, *The Triplets of Belleville*). Avenues: ACT, POS.
+- **Ron Clements** (Disney director, *The Little Mermaid*, *Aladdin*, *Moana*). Avenues: PRI, TIM, ACT, STG, WRK.
+- **Bianca Cline** (stop-motion crew, small characters in real spaces). Avenues: SMS.
+- **Joel Crawford** (director, *Puss in Boots: The Last Wish*). Avenues: TIM.
+- **Merlin Crossingham** (Aardman director, *Wallace & Gromit: Vengeance Most Fowl*). Avenues: SMP.
+- **James Curran** (GIF animator). Avenues: LOP.
+- **Marc Davis** (Disney animator and designer, one of the Nine Old Men). Avenues: POS.
+- **Andreas Deja** (Disney animator, Scar, Gaston and Jafar; Deja View blog). Avenues: TIM, POS.
+- **Marcel Delgado** (model maker, the puppets of *King Kong* (1933)). Avenues: SMP.
+- **Pete Docter** (Pixar director, *Up*, *Inside Out*). Avenues: ACT, STY.
+- **Adam Elliot** (director, *Mary and Max*, *Memoir of a Snail*). Avenues: SMP.
+- **Steve Emerson** (LAIKA visual effects supervisor). Avenues: SMP, SMS.
+- **Eric Goldberg** (Disney animator, the Genie in *Aladdin*). Avenues: PRI, STY.
+- **Pav Grochola** (effects supervisor, Spider-Verse linework). Avenues: STY.
+- **Steve Grossman** (self-taught character animator). Avenues: WRK.
+- **Frank Harper** (Aardman animator, Wallace & Gromit). Avenues: SMP.
+- **Ken Harris** (Warner Bros. animator, Chuck Jones's lead animator). Avenues: STY.
+- **Ray Harryhausen** (stop-motion effects master, *Jason and the Argonauts*). Avenues: SMS.
+- **Alan Hawkins** (head of character animation, *The Mitchells vs. the Machines*, *Across the Spider-Verse*). Avenues: TIM, WRK, STY.
+- **Emery Hawkins** (animator at Lantz, Warner and elsewhere, fluid distortion). Avenues: PRI.
+- **Georgina Hayns** (LAIKA puppet fabrication lead). Avenues: SMP.
+- **Don Hertzfeldt** (independent animator, *World of Tomorrow*). Avenues: STY.
+- **Takeshi Honda** (animation director, *The Boy and the Heron*). Avenues: WRK, STY.
+- **Ed Hooks** (acting teacher for animators, *Acting for Animators*). Avenues: ACT.
+- **John Hubley** (UPA designer and director, later Hubley Studio). Avenues: STY.
+- **Toshiyuki Inoue** (key animator, realist motion, *The Boy and the Heron*). Avenues: TIM, PHY, STY.
+- **Mitsuo Iso** (key animator and director, *Dennou Coil*, full limited animation). Avenues: TIM, PHY, STY.
+- **Etienne Jacob** (generative GIF artist, bleuje.com). Avenues: LOP.
+- **Marcin Jakubowski** (*Klaus* crew, interviewed on its 2D lighting). Avenues: STY.
+- **Ollie Johnston** (Disney animator, one of the Nine Old Men, co-author of *The Illusion of Life*). Avenues: PRI, TIM, POS, STG.
+- **Chuck Jones** (Warner Bros. director, Road Runner, *What's Opera, Doc?*). Avenues: PRI, ACT, STG, STY.
+- **Oliver Jones** (LAIKA animator). Avenues: SMP.
+- **Milt Kahl** (Disney animator, one of the Nine Old Men, Shere Khan and Medusa). Avenues: STG, WRK.
+- **John Kahrs** (director, *Paperman*). Avenues: STY.
+- **Yoshinori Kanada** (Japanese key animator, founder of the Kanada style). Avenues: TIM, STY.
+- **Craig S. Kaplan** (computer scientist, mathematical animated GIFs). Avenues: LOP.
+- **Glen Keane** (Disney animator, Ariel, the Beast, Tarzan). Avenues: ACT, STY.
+- **Travis Knight** (LAIKA chief executive and director, *Kubo and the Two Strings*). Avenues: SMP.
+- **Pete Kozachik** (director of photography, *The Nightmare Before Christmas*). Avenues: SMS.
+- **Shinsaku Kôzuma** (Japanese key animator). Avenues: TIM, WRK, STY.
+- **Eric Larson** (Disney animator, one of the Nine Old Men, trainer of the next generation). Avenues: PRI, STG.
+- **Kirsten Lepore** (stop-motion and loop director, *Bottle*, *Hi Stranger*). Avenues: SMP, LOP.
+- **Kornel Lesiński** (developer of gifski). Avenues: LOP.
+- **Abbey Lossing** (illustrator and animator, moving covers). Avenues: LOP.
+- **Andrea Love** (stop-motion animator in needle-felted wool). Avenues: SMP.
+- **Graham G. Maiden** (stop-motion animator). Avenues: SMP.
+- **Carmen Bromfield Mason** (Aardman animator, Wallace & Gromit). Avenues: SMP.
+- **Barth Maunoury** (Fortiche director, *Arcane*). Avenues: STY.
+- **Brian McLean** (LAIKA director of rapid prototyping, replacement faces). Avenues: SMP.
+- **Hayao Miyazaki** (director and animator, Studio Ghibli). Avenues: PRI, TIM, ACT, STG, PHY.
+- **Yasunori Miyazawa** (Japanese key animator). Avenues: PHY.
+- **Rebecca Mock** (illustrator and GIF artist). Avenues: LOP.
+- **Fred Moore** (Disney animator, the Seven Dwarfs and the redesigned Mickey). Avenues: PRI, POS.
+- **Tomm Moore** (director, Cartoon Saloon, *Song of the Sea*, *Wolfwalkers*). Avenues: STY.
+- **Françoise Mouly** (art editor, *The New Yorker* covers). Avenues: LOP.
+- **John Musker** (Disney director, *The Little Mermaid*, *Aladdin*, *Moana*). Avenues: PRI, TIM, ACT, STG, WRK.
+- **Makoto Nagasawa** (early Toei animator). Avenues: TIM.
+- **Erich Nagler** (art director, Google Doodles). Avenues: LOP.
+- **Takashi Nakamura** (key animator and director, *Akira* effects). Avenues: PHY.
+- **Grim Natwick** (animator, designer of Betty Boop, Snow White in *Snow White*). Avenues: PRI.
+- **Victor Navone** (Pixar animator, shares shot planning thumbnails). Avenues: WRK.
+- **Maurice Noble** (layout and background designer for Chuck Jones). Avenues: STG.
+- **Yuri Norstein** (Russian animator, *Hedgehog in the Fog*, *Tale of Tales*). Avenues: SMS.
+- **Shinya Ohira** (key animator, loose and expressive sakuga). Avenues: STY.
+- **Hiroyuki Okiura** (animator and director, *Jin-Roh*, *A Letter to Momo*). Avenues: TIM.
+- **Lindsey Olivares** (production designer, *The Mitchells vs. the Machines*). Avenues: POS.
+- **Yasuo Otsuka** (Toei and Telecom animator, *Lupin III*, mentor to Miyazaki). Avenues: PRI, TIM.
+- **Sergio Pablos** (director, *Klaus*). Avenues: ACT.
+- **Jeff Panko** (animator, *Spider-Man: Into the Spider-Verse*). Avenues: TIM.
+- **Nick Park** (Aardman director, Wallace & Gromit). Avenues: SMP.
+- **Van Partible** (creator of *Johnny Bravo*, wrote on *The Dover Boys*). Avenues: STY.
+- **PES** (object animator, *Western Spaghetti*). Avenues: SMS.
+- **Aleksandr Petrov** (paint-on-glass animator, *The Old Man and the Sea*). Avenues: STY.
+- **Jonni Phillips** (animator, weight on threes and fours). Avenues: TIM.
+- **Bill Plympton** (independent animator, *Your Face*, hand-drawn features). Avenues: STY.
+- **Břetislav Pojar** (Czech puppet animator and director). Avenues: PHY, SMP.
+- **Loyd Price** (Aardman animator, Gromit). Avenues: SMP.
+- **Brothers Quay** (puppet animators, *Street of Crocodiles*). Avenues: SMS.
+- **Monica Racic** (*The New Yorker* multimedia editor). Avenues: LOP.
+- **Lotte Reiniger** (silhouette animator, *The Adventures of Prince Achmed*). Avenues: SMS.
+- **Dave Alex Riddett** (Aardman director of photography). Avenues: SMP, SMS.
+- **Matthieu Rouxel** (animation lead on stylised CG features, *TMNT: Mutant Mayhem*). Avenues: STY.
+- **Jeff Rowe** (director, *Teenage Mutant Ninja Turtles: Mutant Mayhem*). Avenues: STY.
+- **Tom Ruegger** (producer, *Animaniacs*, *Tiny Toon Adventures*). Avenues: STY.
+- **Brad Schiff** (LAIKA animation supervisor). Avenues: SMP.
+- **Raymond Schlitter** (pixel artist, SLYNYRD Pixelblog). Avenues: PHY, LOP.
+- **Anthony Scott** (stop-motion animator, StopMotionAnimation.com Handbook). Avenues: SMP.
+- **Henry Selick** (director, *The Nightmare Before Christmas*, *Coraline*). Avenues: SMP.
+- **Domee Shi** (Pixar director, *Bao*, *Turning Red*). Avenues: ACT, LOP.
+- **Linda Simensky** (animation programming executive, Cartoon Network and PBS Kids). Avenues: ACT.
+- **Jason Stalman** (stop-motion animator, Madame Frou Frou in *The Boxtrolls*). Avenues: SMP.
+- **Isao Takahata** (director, *The Tale of the Princess Kaguya*, Ghibli co-founder). Avenues: ACT, STG.
+- **Genndy Tartakovsky** (director, *Samurai Jack*, *Primal*, *Dexter's Laboratory*). Avenues: TIM, ACT, STY.
+- **Frank Thomas** (Disney animator, one of the Nine Old Men, co-author of *The Illusion of Life*). Avenues: PRI, TIM, POS, STG, WRK.
+- **Phil Tippett** (stop-motion and go-motion effects, *Dragonslayer*, *RoboCop*). Avenues: SMS.
+- **Ori Toor** (illustrator and loop animator). Avenues: LOP.
+- **Jiří Trnka** (Czech puppet animator and director). Avenues: SMP.
+- **Sadao Tsukioka** (early Toei animator). Avenues: TIM.
+- **Jim Tyer** (Terrytoons animator, wild off-model distortion). Avenues: TIM.
+- **Mark Waring** (animation director, *Isle of Dogs*). Avenues: SMP.
+- **Ben Washam** (Warner Bros. animator for Chuck Jones). Avenues: ACT.
+- **Matteo Watzky** (animation critic, Animétudes and fullfrontal.moe). Avenues: TIM, STY.
+- **Mark Whiting** (designer of the Iron Giant's face). Avenues: POS, DLG.
+- **Dave Whyte** (loop artist, Bees & Bombs). Avenues: LOP.
+- **Matt Williames** (animator, *Klaus*). Avenues: STY.
+- **Richard Williams** (animator and teacher, *The Animator's Survival Kit*, animation director of *Who Framed Roger Rabbit*). Avenues: TIM, STY.
+- **Alex Dudok de Wit** (animation journalist, Cartoon Brew). Avenues: PRI, TIM, ACT, STG, WRK, STY.
+- **Michaël Dudok de Wit** (director, *Father and Daughter*, *The Red Turtle*). Avenues: STY.
+- **Jan Švankmajer** (Czech surrealist animator). Avenues: SMS.
+
+## Community and teaching voices
+Practitioners, teaching blogs and 11 Second Club winners. Most of their tips carry the community label.
+
+- **Bart Bossaert** (community: 11 Second Club winner). Avenues: TIM, ACT, POS, STG, PHY, WRK.
+- **Camille Campion** (community: AnimSchool interviewee). Avenues: POS, WRK.
+- **Andrew Chesworth** (community: 11 Second Club blog). Avenues: ACT, POS.
+- **BJ Crawford** (community: 11 Second Club winner). Avenues: WRK.
+- **Jean-Luc Delhougne** (community: AnimSchool blog writer, blocking-plus workflow). Avenues: TIM, PHY, WRK.
+- **Rex Fang** (community: 11 Second Club winner). Avenues: PRI, ACT, DLG.
+- **Muhammad Irfan Farooq** (community: AnimSchool interviewee). Avenues: PHY, WRK.
+- **Tim Granberg** (community: 11 Second Club winner). Avenues: STG.
+- **Liane-Cho Han** (community: 11 Second Club winner). Avenues: ACT, POS, STG, WRK.
+- **Chuck Harvey** (community: lecturer on Milt Kahl's thumbnails). Avenues: STG, WRK.
+- **Patrick Junghans** (community: 11 Second Club winner). Avenues: ACT, STG, DLG, WRK.
+- **Tyler Kakac** (community: AnimSchool blog writer). Avenues: PRI, POS.
+- **Sergio Martin** (community: AnimSchool interviewee). Avenues: WRK.
+- **Jason Martinsen** (community: animator, jaw advice relayed by Shepherd). Avenues: DLG.
+- **Ales Mav** (community: 11 Second Club winner). Avenues: TIM, ACT, PHY, WRK.
+- **Matt Meyer** (community: 11 Second Club winner). Avenues: ACT, POS, PHY, DLG, WRK.
+- **Peter Nagy** (community: 11 Second Club winner). Avenues: DLG.
+- **Toniko Pantoja** (community: animator and teacher). Avenues: PRI, TIM.
+- **Daniel Paul** (community: AnimSchool blog writer, quadrupeds). Avenues: PHY.
+- **Ricky Renna** (community: AnimSchool facial animation teacher). Avenues: DLG.
+- **Kevin Rucker** (community: 11 Second Club winner). Avenues: ACT, DLG, WRK.
+- **Ere Santos** (community: animator, *Spirit Untamed*). Avenues: PHY, WRK.
+- **Martin Scotto** (community: AnimSchool blog writer). Avenues: PRI, WRK.
+- **Sean Sexton** (community: animator, lip-sync advice relayed by Shepherd). Avenues: DLG.
+- **Matt Shepherd** (community: 11 Second Club winner). Avenues: PRI, DLG.
+- **Timothy Suarez** (community: AnimSchool blog writer). Avenues: STG, PHY, WRK.
+- **Kelly Vawter** (community: AnimSchool blog writer). Avenues: POS.
+- **Alexander Williams** (community: animator and teacher, Animation Apprentice blog). Avenues: TIM, ACT, POS, STG, DLG, WRK.
+- **Morgan Williams** (community: School of Motion writer). Avenues: TIM.

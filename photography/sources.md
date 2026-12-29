@@ -1,0 +1,158 @@
+---
+id: PHO-SRC
+title: Photography sources
+skillset: photography
+summary: Every source cited in the photography skillset, one per line, with confidence label, for audit.
+open_when: ["checking where a photography tip came from", "auditing confidence labels"]
+related: [README.md, people.md]
+---
+
+# Photography sources
+Labels: verified (their own words, read in a primary source), secondary (reputable reporting or reference), community (practitioner, forum or blog). Quotation sites are secondary and flagged where the original is untraced.
+
+## Masters in their own words
+- [PHO-S001] Henri Cartier-Bresson, *The Decisive Moment* preface, 1952 (reproduced). http://photohelios-team.blogspot.com/2009/02/essay-henri-cartier-bresson-1952.html · verified
+- [PHO-S002] Garry Winogrand, interview with Barbaralee Diamonstein, 1981. https://americansuburbx.com/2008/10/theory-interview-with-garry-winogrand.html · verified
+- [PHO-S003] Garry Winogrand, "Monkeys Make the Problem More Difficult", *Image*, 1972. https://americansuburbx.com/2012/01/interview-monkeys-make-problem-more.html · verified
+- [PHO-S004] Sam Abell, "Found: Reflections on a Japanese Fish Tank", National Geographic. https://www.nationalgeographic.com/photography/article/found-reflections-on-a-japanese-fish-tank · verified
+- [PHO-S005] Sam Abell, retrospective interview, Lenscratch, 2026. http://lenscratch.com/2026/12/sam-abell/ · verified
+- [PHO-S006] Sam Abell, "Cuba Up Close", Streetlight Magazine, 2014. https://streetlightmag.com/2014/12/28/sam-abell-cuba-up-close/ · verified
+- [PHO-S007] Fan Ho, interview, LeicaLiker, 2013. https://leicaliker.com/2013/01/11/fan-ho-hong-kong-master-street-photographer-1/ · verified
+- [PHO-S008] Jay Maisel, interview, PhotoInsider (Unique Photo). https://uniquephotoinsider.wordpress.com/1999/06/22/jay-maisel/ · verified
+- [PHO-S009] Jay Maisel, "Favorites" and advice, jaymaisel.com. https://www.jaymaisel.com/collections/favorites · verified
+- [PHO-S010] Gregory Crewdson, interview with Ken Weingart, PetaPixel, 2016. https://petapixel.com/2016/05/18/interview-gregory-crewdson/ · verified
+- [PHO-S011] Dan Winters, interview, Jamie Goodsell blog, 2013. http://jamiegoodsell.blogspot.com/2013/11/photography-interview-dan-winters.html · verified
+- [PHO-S012] Dan Winters, interview, NZ Geographic. https://www.nzgeo.com/photography/dan-winters/ · verified
+- [PHO-S013] Paolo Roversi, interview (from PDN), PHOTOGRAPHER Magazine. https://www.photographermagazine.net/paolo-roversi/ · verified
+- [PHO-S014] Paolo Roversi, on his Paris exhibition, Marie Claire UK, 2024. https://www.marieclaire.co.uk/fashion/paolo-roversi-paris-exhibition · verified
+- [PHO-S015] Paolo Roversi, "The feeling for light", 1854 Photography, 2017. https://www.1854.photography/2017/11/roversi-interview/ · verified
+- [PHO-S016] David Hobby, "Lighting 101: Balancing Flash and Ambient, Pt 1", Strobist, 2006. https://strobist.blogspot.com/2006/03/lighting-101-balancing-flash-and.html · verified
+- [PHO-S017] David Hobby, "Balancing Flash With Ambient, Pt 2", Strobist, 2006. https://strobist.blogspot.com/2006/03/lighting-101balancing-flash-with.html · verified
+- [PHO-S018] David Hobby, "Strobe/Ambient Balance: A Shorthand Way of Thinking", Strobist, 2008. https://strobist.blogspot.com/2008/10/strobeambient-balance-shorthand-way-of.html · verified
+- [PHO-S019] David Hobby, "Lighting in the Dark", Strobist, 2010. https://strobist.blogspot.com/2010/09/lighting-in-dark-summer-reading.html · verified
+- [PHO-S020] Gregory Heisler, "Greg Heisler on Light and Color", Strobist, 2017. https://strobist.blogspot.com/2017/05/greg-heisler-on-light-and-color.html · verified
+- [PHO-S021] Gregory Heisler, "Tips From a Pro", Popular Photography, 2013. https://www.popphoto.com/how-to/2013/12/tips-pro-gregory-heisler-portrait-photography/ · verified
+- [PHO-S022] Joe McNally, *The Hot Shoe Diaries*, publisher sample, 2009. https://ptgmedia.pearsoncmg.com/images/9780321580146/excerpts/Hot-Shoe-Diaries-Joe-McNally-sample.pdf · verified
+- [PHO-S023] Joe McNally, *Hot Shoe Diaries* excerpts, Rangefinder. https://rangefinderonline.com/news-features/tips-techniques/big-light-from-small-flashes-excerpts-from-the-hot-shoe-diaries-2/ · verified
+- [PHO-S024] Michael Reichmann, "Expose (to the) Right", Luminous Landscape, 2003. https://www.luminous-landscape.com/expose-right/ · verified
+- [PHO-S025] Michael Reichmann, "Optimizing Exposure", Luminous Landscape, 2011. https://luminous-landscape.com/optimizing-exposure/ · verified
+- [PHO-S026] Joel Meyerowitz, "Icon with a Leica", Leica blog, 2012. https://leica-camera.blog/2012/04/02/joel-meyerowitz-icon-with-a-leica/ · verified
+- [PHO-S027] Sebastião Salgado, interview with Keith Wilson, Digital Camera World, 2017. https://www.digitalcameraworld.com/photography/photography-styles/sebastiao-salgado-in-his-own-words-my-photography-is-my-life-its-my-way-of-life-if-people-after-i-disappear-use-my-photography-as-a-reference-of-the-moment-that-i-lived-ok-that-can-become-a-legacy-but-now-i-cannot-speak-about-legacy · verified
+- [PHO-S028] Sebastião Salgado, on *Amazônia*, 1stDibs Introspective. https://www.1stdibs.com/introspective-magazine/sebastiao-salgado-at-peter-fetterman/ · verified
+- [PHO-S029] Richard Avedon, interview, PBS NewsHour. https://www.pbs.org/newshour/show/an-avedon-portrait · verified
+- [PHO-S030] Platon, "Master of the Portrait of Power", Digital Photo Pro. https://www.digitalphotopro.com/profiles/platon-master-of-the-portrait-of-power/ · verified
+- [PHO-S031] Platon, podcast with Peter Mallouk. https://petermallouk.com/podcasts/platon/ · verified
+- [PHO-S032] Arnold Newman, interview, americansuburbx, 2009. http://americansuburbx.com/2009/10/interview-interview-with-arnold-newman.html · verified
+- [PHO-S033] Annie Leibovitz, "The View From Behind the Lens", NPR, 2008. https://www.northcountrypublicradio.org/news/npr/97103150/annie-leibovitz-the-view-from-behind-the-lens · verified
+- [PHO-S034] Peter Hurley, "Peter Hurley 'Squinched' Our Staff", Rangefinder. https://rangefinderonline.com/news-features/tips-techniques/peter-hurley-squinched-our-staff-2/ · verified
+- [PHO-S035] Peter Hurley, "Tips From a Pro", Popular Photography, 2015. https://www.popphoto.com/how-to/2015/04/tips-pro-peter-hurley-high-end-headshot-photography/ · verified
+- [PHO-S036] Rineke Dijkstra, retrospective transcript, Guggenheim, 2012. https://www.guggenheim.org/wp-content/uploads/2021/08/dijkstra_exhibition_transcript.pdf · verified
+- [PHO-S037] Rineke Dijkstra, interview with Anne-Celine Jaeger (2007), Harvey Benge blog. http://harveybenge.blogspot.com/2010/01/rineke-dijkstra-conversation.html · verified
+- [PHO-S038] Raghu Rai, interview with Udit Kulshrestha. https://www.uditkulshrestha.com/text-writings-udit-photographer/interview-raghu-rai · verified
+
+## Reporting, reference and books about them
+- [PHO-S039] Cartier-Bresson, Charlie Rose interview (2000) excerpts, SweetSearch. https://interview.sweetsearch.com/2010/11/henri-cartier-bresson.html · secondary
+- [PHO-S040] Cartier-Bresson interviews 1957-1989, Wikiquote. https://en.wikiquote.org/wiki/Henri_Cartier-Bresson · secondary
+- [PHO-S041] John Szarkowski, *The Photographer's Eye* (1966), excerpts, TFAOI. https://www.tfaoi.org/aa/7aa/7aa982a.htm · secondary
+- [PHO-S042] Minor White, review of *The Photographer's Eye*, Aperture, 1967. https://archive.aperture.org/article/1967/3/3/the-photographers-eye · secondary
+- [PHO-S043] Stephen Shore, *The Nature of Photographs*, review "Essential on every level", Eye Magazine. https://eyemagazine.com/review/article/essential-on-every-level · secondary
+- [PHO-S044] Ansel Adams on Weston's definition of composition, Luminous Landscape, "Composition 2". https://luminous-landscape.com/composition-2/ · secondary
+- [PHO-S045] Ansel Adams quotes (Playboy 1983; "A Personal Credo" 1943), Wikiquote. https://en.wikiquote.org/wiki/Ansel_Adams · secondary
+- [PHO-S046] *Monolith, the Face of Half Dome*, Wikipedia. https://en.wikipedia.org/wiki/Monolith,_the_Face_of_Half_Dome · secondary
+- [PHO-S047] "Zone System", Wikipedia. https://en.wikipedia.org/wiki/Zone_System · secondary
+- [PHO-S048] "Exposing to the right", Wikipedia. https://en.wikipedia.org/wiki/Exposing_to_the_right · secondary
+- [PHO-S049] David Hurn and Bill Jay, *On Being a Photographer* (1997), Amateur Photographer. https://amateurphotographer.com/latest/photo-news/magnum-photographer-david-hurn-reveals-secret-success-good-pair-shoes/ · secondary
+- [PHO-S050] David Hurn, *A Life in Pictures* (BBC, 2017), Fuji Rumors. https://www.fujirumors.com/magnum-photographer-david-hurn-shoots-fujifilm-x-photography-has-just-two-controls-where-you-stand-and-when-you-press-the-button/ · secondary
+- [PHO-S051] Diane Arbus quotes (Aperture monograph 1972), Wikiquote. https://en.wikiquote.org/wiki/Diane_Arbus · secondary
+- [PHO-S052] Dorothea Lange quotes, Wikiquote. https://en.wikiquote.org/wiki/Dorothea_Lange · secondary
+- [PHO-S053] Alex Webb and Rebecca Norris Webb, *On Street Photography and the Poetic Image* (2014), Communication Arts review. https://www.commarts.com/book-reviews/on-street-photography-and-the-poetic-image · secondary
+- [PHO-S054] Alex Webb quotes, PhotoQuotes. https://photoquotes.com/author/alex-webb- · secondary
+- [PHO-S055] Jay Maisel, "Let the Image Find You", Samy's blog. https://blog.samys.com/jay-maisel-let-image-find/ · secondary
+- [PHO-S056] Sam Abell B&H lecture, precise-moment.com, 2015. https://precise-moment.com/2015/12/31/sam-abell-discusses-how-to-make-a-lasting-photograph/ · secondary
+- [PHO-S057] Tim Parkin and Joe Cornish, "Galen Rowell, Master Photographer", On Landscape, 2011. https://www.onlandscape.co.uk/2011/01/master-photographer-galen-rowell/ · secondary
+- [PHO-S058] "Transcending Nature: A Tribute to Galen Rowell", Popular Photography, 2008. https://www.popphoto.com/photos/2008/12/transcending-nature-tribute-galen-rowell/ · secondary
+- [PHO-S059] QT Luong, "Galen Rowell Books". http://www.terragalleria.com/blog/galen-rowell-books/ · secondary
+- [PHO-S060] Galen Rowell profile, about photography. https://aboutphotography.blog/photographer/galen-rowell · secondary
+- [PHO-S061] "Graduated neutral-density filter", Wikipedia. https://en.wikipedia.org/wiki/Graduated_neutral-density_filter · secondary
+- [PHO-S062] Crewdson, *Cathedral of the Pines*, 1854 Photography, 2017. https://www.1854.photography/2017/06/crewdson-cathedral/ · secondary
+- [PHO-S063] Crewdson, Vogue Italia interview, 2016, Gagosian press PDF. https://gagosian.com/media/gallery/press/2016/ac679654bc0e5e841c3061b1c9fd9e8b.pdf · secondary
+- [PHO-S064] Irving Penn on north light, Photogpedia. https://photogpedia.com/irving-penn/ · secondary
+- [PHO-S065] Irving Penn Archives: Ethnographic studies, Art Institute of Chicago. https://archive.artic.edu/irvingpennarchives/ethnographic/ · secondary
+- [PHO-S066] "Irving Penn", Wikipedia. https://en.wikipedia.org/wiki/Irving_Penn · secondary
+- [PHO-S067] Martin Parr obituary, New Statesman, 2025. https://www.newstatesman.com/appreciation/2025/12/goodbye-martin-parr · secondary
+- [PHO-S068] Matt Ruby, "Martin Parr: Fight propaganda", Working Methods. https://workingmethods.substack.com/p/martin-parr-fight-propaganda · secondary
+- [PHO-S069] Martin Parr quotes, PhotoQuotes. https://photoquotes.com/author/martin-parr · secondary
+- [PHO-S070] Gregory Heisler video pick, PDN, 2013. https://pdnpulse.pdnonline.com/2013/10/pdn-video-pick-gregory-heislers-tips-on-lighting-portraits.html · secondary
+- [PHO-S071] Heisler's *50 Portraits*, MassLive, 2013. https://www.masslive.com/living/2013/12/gregory_heislers_50_portraits_gives_stories_behind_pictures_of_world_leaders_athletes_artists.html · secondary
+- [PHO-S072] "Michael Kenna (photographer)", Wikipedia. https://en.wikipedia.org/wiki/Michael_Kenna_(photographer) · secondary
+- [PHO-S073] "The Americans (photography)", Wikipedia. https://en.wikipedia.org/wiki/The_Americans_(photography) · secondary
+- [PHO-S074] Daido Moriyama retrospective, AnOther Magazine. https://www.anothermag.com/art-photography/14910/daido-moriyama-a-retrospective-co-berlin-prestel · secondary
+- [PHO-S075] Moriyama and Provoke, Huck. https://www.huckmag.com/article/daido-moriyamas-tense-photographs-explore-the-gritty-underbelly-of-20th-century-japan · secondary
+- [PHO-S076] "Weegee", Wikipedia. https://en.wikipedia.org/wiki/Weegee · secondary
+- [PHO-S077] Barry Popik, "F/8 and be there". https://barrypopik.com/blog/f8_and_be_there · secondary
+- [PHO-S078] Richard Avedon: Portraits, Metropolitan Museum of Art, 2002. https://www.metmuseum.org/exhibitions/listings/2002/richard-avedon · secondary
+- [PHO-S079] Nathan Vass, "On Richard Avedon's In the American West". https://www.nathanvass.com/p/on-richard-avedons-in-the-american-west · secondary
+- [PHO-S080] "The Distinct Art of Richard Avedon's Portraits", Saatchi Art. https://canvas.saatchiart.com/art/art-history-101/the-distinct-art-of-richard-avedons-portraits · secondary
+- [PHO-S081] Avedon on Marilyn Monroe, Phillips. https://www.phillips.com/detail/richard-avedon/NY040318/21 · secondary
+- [PHO-S082] *Richard Avedon: Portraits, 1952-1970*, Portland Museum of Art. https://www.portlandmuseum.org/exhibitions/richard-avedon-portraits-1952-1970/ · secondary
+- [PHO-S083] "Richard Avedon's Trailblazing Portrait of the American West", Blind Magazine. https://www.blind-magazine.com/news/richard-avedons-trailblazing-portrait-of-the-american-west/ · secondary
+- [PHO-S084] Joel Meyerowitz, *Cape Light* foreword (1977 interviews), Progressive Street, 2025. https://www.progressive-street.com/tipsandtecniques/2025/6/4/joel-meyerowitz-by-batsceba-hardy · secondary
+- [PHO-S085] Meyerowitz in *Where I Find Myself*, Boston Globe, 2018. https://www.bostonglobe.com/arts/art/2018/03/15/coloring-our-world-from-cave-paintings-today/tncKMzbWDqSQj66QSvyCBI/story.html · secondary
+- [PHO-S086] William Eggleston, *The Democratic Forest* (1989), F Newsmagazine, 2010. https://fnewsmagazine.com/2010/04/democratic-camera/ · secondary
+- [PHO-S087] "I am at war with the obvious", Kirkville. https://kirkville.com/i-am-at-war-with-the-obvious/ · secondary
+- [PHO-S088] William Eggleston quotes, PhotoQuotes. https://photoquotes.com/author/william-eggleston · secondary
+- [PHO-S089] Jim Carroll, "William Eggleston: I am at War with the Obvious", 2026. https://www.jimcarrollsblog.com/blog/2026/11/12/william-eggleston-i-am-at-war-with-the-obvious · secondary
+- [PHO-S090] Salgado on digital and Tri-X grain (ROM interview), PetaPixel, 2024. https://petapixel.com/2024/02/07/the-enduring-value-of-bw-photos-in-the-age-of-digital-and-color/ · secondary
+- [PHO-S091] Sebastião Salgado audio guide, Fotografiska Shanghai. https://shanghai.fotografiska.com/en/sebastiao-salgado · secondary
+- [PHO-S092] Saul Leiter, interview with Dean Brierly (2009), AZQuotes. https://www.azquotes.com/quote/1077707 · secondary
+- [PHO-S093] Saul Leiter quotes (incl. *In No Great Hurry* review), AZQuotes. https://www.azquotes.com/author/45218-Saul_Leiter · secondary
+- [PHO-S094] "The Colorful Compositions of Saul Leiter", Velvet Eyes. https://velveteyes.net/portraits/saul-leiter/ · secondary
+- [PHO-S095] Saul Leiter Foundation. https://www.saulleiterfoundation.org/ · secondary
+- [PHO-S096] Ernst Haas quotes (originals unsourced), John Paul Caponigro. https://www.johnpaulcaponigro.com/blog/12029/24-quotes-by-photographer-ernst-haas/ · secondary
+- [PHO-S097] Annie Leibovitz, *At Work* (2008) quotes, PhotoQuotes. https://photoquotes.com/author/annie-leibovitz · secondary
+- [PHO-S098] Annie Leibovitz quotes, On Portraits. https://www.onportraits.com/annie-leibovitz-quotes/ · secondary
+- [PHO-S099] Steve McCurry, attributed to *Australian Photography* (2013), Joe Edelman. https://www.joeedelman.com/steve-mccurry · secondary
+- [PHO-S100] "Steve McCurry" (2016 manipulation controversy), Wikipedia. https://en.wikipedia.org/wiki/Steve_McCurry · secondary
+- [PHO-S101] Yousuf Karsh, Churchill account, Art Canada Institute. https://artbooks.artcanada.com/yousuf-karsh/key-works/churchill · secondary
+- [PHO-S102] "How Platon Photographs Power", Foreign Policy, 2024. https://foreignpolicy.com/2024/07/24/platon-photographs-power-character/ · secondary
+- [PHO-S103] Arnold Newman obituary with NPR interview (2000), KERA, 2006. https://www.keranews.org/2006-06-07/photographer-arnold-newman-dies-at-88 · secondary
+- [PHO-S104] "Arnold Newman", Wikipedia. https://en.wikipedia.org/wiki/Arnold_Newman · secondary
+- [PHO-S105] Peter Lindbergh on retouching, Fstoppers. https://fstoppers.com/spotlight/peter-lindbergh-addresses-pressure-photoshop-his-list-subjects-new-interview-205389 · secondary
+- [PHO-S106] Peter Lindbergh obituary, Legacy, 2019. https://www.legacy.com/news/peter-lindbergh-1944-2019-photographer-of-supermodels · secondary
+- [PHO-S107] Fan Ho, "Approaching Shadow", about photography. https://aboutphotography.blog/blog/story-of-approaching-shadow-by-fan-ho · secondary
+- [PHO-S108] Fan Ho, "Edit or not to edit", about photography, 2020. https://aboutphotography.blog/blog/2020/2/14/edit-or-not-to-edit-thats-the-question-story-behind-approaching-shadow-by-fan-ho · secondary
+- [PHO-S109] Raghu Rai, The Hindu, 2024, PressReader. https://www.pressreader.com/india/the-hindu-kozhikode-9WWA/20240428/282656102521641 · secondary
+- [PHO-S110] Joseph Squier, "Deeper Dive #5" (on Lange). https://josephsquier.substack.com/p/deeper-dive-5-b9a · secondary
+- [PHO-S111] "Nick Brandt", Wikipedia. https://en.wikipedia.org/wiki/Nick_Brandt · secondary
+- [PHO-S112] "Robert Adams (photographer)", Wikipedia. https://en.wikipedia.org/wiki/Robert_Adams_(photographer) · secondary
+- [PHO-S113] "Eliot Porter", Wikipedia. https://en.wikipedia.org/wiki/Eliot_Porter · secondary
+- [PHO-S114] "Wildlife photography", Wikipedia. https://en.wikipedia.org/wiki/Wildlife_photography · secondary
+- [PHO-S115] *Pepper No. 30*, Wikipedia. https://en.wikipedia.org/wiki/Pepper_No._30 · secondary
+- [PHO-S116] "Food photography" (citing Bellingham and Bybee 2008), Wikipedia. https://en.wikipedia.org/wiki/Food_photography · secondary
+- [PHO-S117] "Focus stacking", Wikipedia. https://en.wikipedia.org/wiki/Focus_stacking · secondary
+- [PHO-S118] "Macro photography", Wikipedia. https://en.wikipedia.org/wiki/Macro_photography · secondary
+- [PHO-S119] "Dayanita Singh", Wikipedia. https://en.wikipedia.org/wiki/Dayanita_Singh · secondary
+- [PHO-S120] Strobist, "Dan in Real Life", 2010. https://strobist.blogspot.com/2010/03/dan-in-real-life.html · secondary
+
+## Community and practitioner sources
+- [PHO-S121] Eric Kim, "How to Shoot Layers in Street Photography", 2016. https://erickimphotography.com/blog/2016/09/30/how-to-shoot-layers-in-street-photography/ · community
+- [PHO-S122] Eric Kim, "15 Street Photography Techniques and Tips", PetaPixel, 2016. https://petapixel.com/2016/08/06/15-street-photography-techniques-tips/ · community
+- [PHO-S123] Simon Garnier, notes from Sam Abell's workshop, 2008. http://www.simongarnier.org/compose-and-wait-sam-abell-national-geographic-photographer/ · community
+- [PHO-S124] Keron Psillas, Sam Abell workshop interview post, 2011. https://www.keronpsillas.com/editing/sam-abell-interview/ · community
+- [PHO-S125] Reading notes on Shore's *The Nature of Photographs*, 2017. http://finalcreativeprojectphoto.blogspot.com/2017/02/week-4-reading-notes-stephen-shore-and.html · community
+- [PHO-S126] photo.net thread, "Irving Penn's lighting". https://www.photo.net/discuss/threads/irving-penns-lighting.437956/ · community
+- [PHO-S127] photo.net thread, "Robert Capa quote". https://www.photo.net/discuss/threads/robert-capa-quote.164311/ · community
+- [PHO-S128] McGunnMedia, "8 Weeks in Portraiture: Dan Winters". https://www.mcgunnmedia.com/blog/8-weeks-in-portraiture-dan-winters/ · community
+- [PHO-S129] PHLEARN, "Dan Winters Style Portrait". https://phlearn.com/tutorial/dan-winters-style-photo-shoot/ · community
+- [PHO-S130] ISO 1200 Magazine, "Replicating Platon's Iconic Portraiture", 2026. https://www.iso1200.com/2026/02/deconstructing-greatness-replicating.html · community
+- [PHO-S131] PictureCorrect, "Headshot Photography Tips" (Peter Hurley). https://www.picturecorrect.com/headshot-photography-tips/ · community
+- [PHO-S132] DPReview, "HA-ETTR". https://www.dpreview.com/articles/8391014823/ha-ettr-an-easier-way-to-expose-to-the-right-using-the-cameras-highlight-alert · community
+- [PHO-S133] LibRaw, "Zones and Digital: Two Methods of Exposing". https://www.libraw.org/node/46 · community
+- [PHO-S134] Luminous Landscape forum, "Expose to the right". https://forum.luminous-landscape.com/index.php?topic=4573.0 · community
+- [PHO-S135] Calgary Camera Club B&W SIG, "The Zone System". https://sites.google.com/site/blackwhitesigs/zonesystem · community
+- [PHO-S136] Spencer Cox, "Why Hyperfocal Distance Charts Are Wrong", Photography Life. https://photographylife.com/why-hyperfocal-distance-charts-are-wrong · community
+- [PHO-S137] NANPA, "Four Ways to Achieve Maximum Depth of Field", 2021. https://nanpa.org/2021/11/15/four-ways-to-achieve-maximum-depth-of-field/ · community
+- [PHO-S138] Jon Gas Fine Art, "Galen Rowell, the light traveler". https://www.jongasfineartphotography.com/art-blog/galen-rowell-the-light-traveler-who-changed-landscape-photography-forever/ · community
+- [PHO-S139] Raghu Rai masterclass (Nat Geo Traveller India 2013), Flickr HCSP thread. https://www.flickr.com/groups/onthestreet/discuss/72157654969070916/ · community
+- [PHO-S140] Jason Bunch, "Be an Instrument to Help Others See". https://jasonbunch.substack.com/p/be-an-instrument-to-help-others-see · community
+- [PHO-S141] Camera-wiki, "F/8 and be there". https://camera-wiki.org/wiki/F/8_and_be_there · community

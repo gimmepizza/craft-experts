@@ -1,0 +1,12 @@
+{
+  "name": "craft-experts",
+  "description": "Sourced craft advice for creative work",
+  "owner": { "name": "gimmepizza" },
+  "plugins": [
+    {
+      "name": "craft-experts",
+      "source": "./",
+      "description": "3,898 sourced tips from great practitioners in 19 creative crafts"
+    }
+  ]
+}

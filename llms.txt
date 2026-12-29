@@ -1,0 +1,8 @@
+# craft-experts
+
+> 3,898 sourced tips from great practitioners in 19 creative crafts, written as rules an AI can act on and check work against. Start with INDEX.md, then open only the files the job needs.
+
+- [INDEX.md](INDEX.md): the 19 skillsets, and where to start for common jobs
+- [CONVENTIONS.md](CONVENTIONS.md): tip format and what each confidence label means
+- [meta/gaps.md](meta/gaps.md): where the sourcing is thin
+- [meta/evidence.md](meta/evidence.md): what has been tested, and what the source check found
