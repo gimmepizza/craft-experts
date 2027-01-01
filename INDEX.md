@@ -8,7 +8,7 @@ summary: Entry point to a library of what the greatest practitioners in video, a
 
 What the greatest practitioners across video, art and creative craft (animators, cinematographers, editors, colourists, sound designers, directors, photographers, musicians, writers, designers, makers, performers and more) have taught about making work better. Written for an AI helping an expert improve, so the tips are rules you can act on and check a piece of work against.
 
-3,898 tips in 19 skillsets, drawn from 2,583 sources. Built 25 Dec 2026, corrected 29 Dec 2026.
+3,958 tips in 20 skillsets, drawn from 2,609 sources. Built 25 Dec 2026, corrected 29 Dec 2026, live visuals added 2 Jan 2027.
 
 ## How to use it
 
@@ -42,6 +42,7 @@ No single file is longer than 300 lines, so opening one never floods the context
 | [Creative practice](creative-practice/README.md) | CRE | 197 | any craft: ideas, taste, habits, practice, feedback, finishing, creative block |
 | [3D art](3d-art/README.md) | 3DA | 221 | CG modelling, sculpting, texturing, look development, lighting and rendering |
 | [Comics](comics/README.md) | COM | 204 | comics, manga, picture books: panels, page layout, pacing, lettering, writing for comics |
+| [Live and interactive visuals](live-visuals/README.md) | LIV | 60 | TouchDesigner, camera and sound-reactive visuals, installations, VJ work, building them with AI |
 
 ## Common jobs and where to start
 
@@ -52,11 +53,12 @@ No single file is longer than 300 lines, so opening one never floods the context
 - **A frame or thumbnail looks flat:** visual-art (composition, value) → cinematography (lighting) → graphic-design (covers).
 - **Making a stop-motion or craft video:** craft-and-making → production-design → animation → cinematography (macro and tabletop).
 - **Writing and voicing an explainer:** writing (narration scripts) → performance-and-voice → sound-design.
+- **An interactive or sound-reactive piece:** live-visuals → motion-design-and-vfx → colour-grading.
 - **Stuck, or the work feels generic:** creative-practice, then the skillset's own Tier 1 principles.
 
 ## Tip format, in short
 
-Every tip has an ID like `EDT-RHY-04`, a **Rule**, **Why**, **Apply** (how to use or check it), **Source** (who said it, link, confidence label) and **See also** links. Confidence labels: `verified` (their own words in a primary source), `secondary` (reputable reporting), `community` (practitioner or forum tip). `unverified` marks a known book nobody could open. Across the library: 859 verified, 1,387 secondary, 320 community and 17 unverified sources. When two tips conflict, prefer the better-sourced one.
+Every tip has an ID like `EDT-RHY-04`, a **Rule**, **Why**, **Apply** (how to use or check it), **Source** (who said it, link, confidence label) and **See also** links. Confidence labels: `verified` (their own words in a primary source), `secondary` (reputable reporting), `community` (practitioner or forum tip). `unverified` marks a known book nobody could open. Across the library: 872 verified, 1,388 secondary, 332 community and 17 unverified sources. When two tips conflict, prefer the better-sourced one.
 
 ## About this library
 

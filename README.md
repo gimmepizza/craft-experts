@@ -1,6 +1,6 @@
 # craft-experts
 
-What great animators, cinematographers, editors, sound designers, writers and makers have said about doing the work well, turned into 3,898 short, sourced tips that an AI assistant (or you) can check a piece of work against.
+What great animators, cinematographers, editors, sound designers, writers and makers have said about doing the work well, turned into 3,958 short, sourced tips that an AI assistant (or you) can check a piece of work against.
 
 Ask an AI to "make this animation better" and you usually get generic advice. This gives it something specific to work from: a rule, the reason, how to check it, who said it and where.
 
@@ -8,7 +8,7 @@ Ask an AI to "make this animation better" and you usually get generic advice. Th
 > **Rule:** When you think a pose has been held long enough, add another 8 to 10 frames.
 > **Apply:** Mark every return to neutral on the timeline, and delay each one unless the story needs the snap.
 
-It covers 19 crafts: animation, cinematography, editing, colour grading, sound design, directing and storytelling, motion design and VFX, short-form video, visual art, photography, music, writing, graphic design, production design, craft and making, performance and voice, creative practice, 3D art and comics.
+It covers 20 crafts: animation, cinematography, editing, colour grading, sound design, directing and storytelling, motion design and VFX, short-form video, visual art, photography, music, writing, graphic design, production design, craft and making, performance and voice, creative practice, 3D art, comics, and live and interactive visuals.
 
 ## Use it with Claude Code
 

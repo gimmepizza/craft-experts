@@ -1,11 +1,11 @@
 ---
 name: craft-experts
-description: Sourced craft advice from great practitioners in 19 creative fields, as rules to act on and check work against. Use when making, reviewing or improving animation, video, cinematography, editing, colour, sound, music, writing, graphic design, illustration, photography, 3D, comics, handmade craft, voice or performance, and the work needs to be better rather than just finished.
+description: Sourced craft advice from great practitioners in 20 creative fields, as rules to act on and check work against. Use when making, reviewing or improving animation, video, cinematography, editing, colour, sound, music, writing, graphic design, illustration, photography, 3D, comics, handmade craft, voice, performance or live interactive visuals (TouchDesigner), and the work needs to be better rather than just finished.
 ---
 
 # craft-experts
 
-A library of 3,898 tips in 19 skillsets. Read only what the job needs.
+A library of 3,958 tips in 20 skillsets. Read only what the job needs.
 
 1. Read [INDEX.md](INDEX.md) and pick the one or two skillsets the job touches.
 2. Read that skillset's `README.md` for its biggest rules and its map of files.

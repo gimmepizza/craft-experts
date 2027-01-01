@@ -100,6 +100,7 @@ related: [sound-and-music.md, ../sound-design/music-for-picture.md]
 | creative-practice | CRE |
 | 3d-art | 3DA |
 | comics | COM |
+| live-visuals | LIV |
 
 Link to other skillsets with relative paths such as `../sound-design/README.md`. Point to the sibling README if you don't know the exact file name.
 
