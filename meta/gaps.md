@@ -37,6 +37,7 @@ Sorted from weakest to strongest share of verified sources. Upgrade from the top
 | editing | 87 | 43 | 49% |
 | graphic-design | 194 | 104 | 54% |
 | colour-grading | 103 | 58 | 56% |
+| live-visuals | 26 | 13 | 50% |
 | production-design | 118 | 76 | 64% |
 
 ## Gaps each agent reported
@@ -60,3 +61,4 @@ Sorted from weakest to strongest share of verified sources. Upgrade from the top
 - **graphic-design:** identity, covers, information design and colour come from direct fetches only; Hische, Lupton, Frere-Jones, Matthew Carter, Mendelsund and Olins are thin, and so is thumbnail craft.
 - **colour-grading:** nothing usable from Joe Gawler, Darren Mostyn or Kevin Shaw; HDR is thin on exact numbers (Netflix and Dolby Vision specs couldn't be fetched).
 - **production-design:** Bhanu Athaiya, Edith Head, Nelson Lowry, Paul Harrod and Aardman art directors; stop-motion set engineering (tie-downs, access for the animator); the frame-rate-to-scale rule for miniatures.
+- **live-visuals** (added 2 Jan 2027): Krueger comes through reading notes, not his own paper; Levin's thesis was read in part; sound-reactive advice leans on one practitioner's notes; nothing first-hand from Rafael Lozano-Hemmer, teamLab, Camille Utterback, Zach Lieberman or Matthew Ragan; the AI reports are a handful of 2026 accounts. Nothing here was tested in TouchDesigner.
